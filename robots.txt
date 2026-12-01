@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yonggunyoung.github.io/premium-gear-hub/sitemap.xml
